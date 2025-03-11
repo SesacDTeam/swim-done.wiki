@@ -1,6 +1,6 @@
 <h3>⚡ 프로젝트</h3>
   <ul type="square">
-    <li><a href=""></a></li>
+    <li><a href="https://github.com/SesacDTeam/swim-done">오수완</a></li>
   </ul>
 
 <h3>📢 그라운드 룰</h3>
@@ -13,7 +13,7 @@
     <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Convention" target="_blank">Convention</a></li>
   </ul>
 
-<h3>📅 데일리 스크럼</h3>
+<h3>📅 깃허브 규칙</h3>
   <ul type="square">
     <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-1">Day 1</a></li>
     <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Day-2">Day 2</a></li>
