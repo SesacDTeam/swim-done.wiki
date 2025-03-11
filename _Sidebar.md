@@ -13,6 +13,7 @@
     <li><a href="https://github.com/SesacDTeam/swim-done/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EA%B7%9C%EC%B9%99#commit-type" target="_blank">깃허브 규칙</a></li>
     <li><a href="https://github.com/SesacDTeam/swim-done/wiki/%EC%A7%80%EB%9D%BC-%EA%B7%9C%EC%B9%99" target="_blank">지라 규칙</a></li>
     <li><a href="https://github.com/SesacDTeam/swim-done/wiki/%EC%BD%94%EB%93%9C-%EA%B7%9C%EC%B9%99" target="_blank">코드 규칙</a></li>
+  </ul>
 
 <h3>📅 스크럼</h3>
   <ul type="square">
