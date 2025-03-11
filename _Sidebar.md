@@ -10,7 +10,8 @@
 
 <h3>👨‍💻 컨벤션</h3>
   <ul type="square">
-    <li><a href="https://github.com/SesacBest/best-calendar-web/wiki/Convention" target="_blank">Convention</a></li>
+    <li><a href="https://github.com/SesacDTeam/swim-done/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EA%B7%9C%EC%B9%99#commit-type" target="_blank">깃허브 규칙</a></li>
+    <li><a href="ht" target="_blank">지라 규칙</a></li>
   </ul>
 
 <h3>📅 깃허브 규칙</h3>
